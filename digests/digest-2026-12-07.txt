@@ -1,0 +1,46 @@
+Daily Cyber News - December 07, 2026
+⚠️ The AI summary failed today, so here are the latest headlines without explanations.
+(Reason: Could not generate digest: gemini-3.5-flash-lite failed after 4 attempts: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits)
+
+🔐 CYBERSECURITY
+- AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets
+  https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html
+- ⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More
+  https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html
+- The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It
+  https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html
+- TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution
+  https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html
+- AARP takes systems offline over AI-related security concerns
+  https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/
+- Hackers flood GitHub with fake Windows apps to spread infostealers
+  https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/
+- Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach
+  https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/
+- LG Energy Solution cyberattack disrupts global production
+  https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/
+
+💻 IT NEWS
+- Claude likes to silently change your contracts
+  https://www.theregister.com/ai-and-ml/2026/12/07/claude-likes-to-silently-change-your-contracts/5315165
+- Now we’re starting to see AI bots fake sign-in credentials after learning from past attacks
+  https://www.theregister.com/security/2026/12/07/now-were-starting-to-see-ai-bots-fake-sign-in-credentials-after-learning-from-past-attacks/5315159
+- AI giants try to solve problem of too many agent standards by creating yet another standards group
+  https://www.theregister.com/ai-and-ml/2026/12/07/ai-giants-try-to-solve-problem-of-too-many-agent-standards-by-creating-yet-another-standards-group/5315144
+- Windows XP desktop photog passes on to greener pastures
+  https://www.theregister.com/offbeat/2026/12/07/windows-xp-desktop-photog-passes-on-to-greener-pastures/5315097
+
+🛠️ SYSADMIN
+- Method Security Hits $1.4 Billion Valuation With $140 Million Series B
+  https://www.securityweek.com/method-security-hits-1-4-billion-valuation-with-140-million-series-b/
+- DOJ Outlines How Prosecutors Will Assess Corporate AI Safeguards
+  https://www.securityweek.com/doj-outlines-how-prosecutors-will-assess-corporate-ai-safeguards/
+- US Power Giant NRG Reveals Customer Data Theft
+  https://www.securityweek.com/us-power-giant-nrg-reveals-customer-data-theft/
+- Mixpanel Resets Credentials in Response to Cyberattack
+  https://www.securityweek.com/mixpanel-resets-credentials-in-response-to-cyberattack/
+
+📚 WORD OF THE DAY
+Mitigation: an action that reduces a risk but does not fully fix it.
+Example: "Apply the mitigation until the patch is out."
+In Portuguese: mitigação
