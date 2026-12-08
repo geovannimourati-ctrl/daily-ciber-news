@@ -6,19 +6,37 @@ Required environment variables (set as GitHub Secrets):
   TELEGRAM_BOT_TOKEN  - token from @BotFather
   TELEGRAM_CHAT_ID    - your Telegram chat id
 Optional:
-  GEMINI_MODEL        - model name (default tries gemini-flash-latest, then gemini-2.5-flash)
+  GEMINI_MODEL           - primary model (default: gemini-3.5-flash-lite)
+  GEMINI_FALLBACK_MODEL  - model tried if the primary one is missing/unavailable
+                           (default: none; set it as a GitHub variable if wanted)
 """
 
 import json
+import logging
 import os
+import random
 import sys
 import time
 import urllib.request
+import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 from google import genai
-from google.genai import types
+from google.genai import errors, types
+
+logging.basicConfig(
+    level=logging.INFO,
+    format="%(asctime)s %(levelname)-7s %(message)s",
+    stream=sys.stdout,
+)
+log = logging.getLogger("daily-cyber-news")
+
+DEFAULT_MODEL = "gemini-3.5-flash-lite"
+MAX_ATTEMPTS = 4            # per model
+BASE_DELAY_SECONDS = 5      # exponential backoff: 5s, 10s, 20s (+ jitter)
+REQUEST_TIMEOUT_MS = 180_000
+RETRYABLE_STATUS = {408, 429, 500, 502, 503, 504}
 
 BRT = timezone(timedelta(hours=-3))
 TODAY = datetime.now(BRT).strftime("%B %d, %Y")
@@ -57,28 +75,142 @@ Separate stories with a blank line. Output only the digest, nothing else.
 """
 
 
+class ModelUnavailable(Exception):
+    """The model does not exist or this key cannot use it (do not retry it)."""
+
+
+def _call_with_retry(client: genai.Client, model: str, config: types.GenerateContentConfig) -> str:
+    """Calls Gemini once per attempt, retrying only temporary failures."""
+    last_error: Exception | None = None
+    for attempt in range(1, MAX_ATTEMPTS + 1):
+        try:
+            log.info("Gemini request: model=%s attempt=%d/%d", model, attempt, MAX_ATTEMPTS)
+            resp = client.models.generate_content(model=model, contents=PROMPT, config=config)
+            text = (resp.text or "").strip()
+            if len(text) > 300:
+                log.info("Gemini OK: model=%s chars=%d", model, len(text))
+                return text.replace("**", "")
+            finish = resp.candidates[0].finish_reason if resp.candidates else "NO_CANDIDATES"
+            feedback = getattr(resp, "prompt_feedback", None)
+            last_error = RuntimeError(f"empty/short response (finish_reason={finish}, feedback={feedback})")
+            log.warning("Gemini returned unusable output: %s", last_error)
+        except errors.APIError as e:
+            last_error = e
+            log.error("Gemini API error: model=%s code=%s status=%s message=%s",
+                      model, e.code, e.status, e.message)
+            if e.code == 404:
+                raise ModelUnavailable(f"{model}: {e.status} {e.message}") from e
+            if e.code in (400, 401, 403):
+                # bad request / invalid key / no permission: retrying will not help
+                raise
+            if e.code not in RETRYABLE_STATUS:
+                raise
+        except Exception as e:  # network errors, timeouts
+            last_error = e
+            log.error("Gemini request failed: model=%s error=%s: %s", model, type(e).__name__, e)
+
+        if attempt < MAX_ATTEMPTS:
+            delay = BASE_DELAY_SECONDS * 2 ** (attempt - 1) + random.uniform(0, 2)
+            log.info("Retrying in %.1fs...", delay)
+            time.sleep(delay)
+    raise RuntimeError(f"{model} failed after {MAX_ATTEMPTS} attempts: {last_error}")
+
+
 def generate_digest() -> str:
-    client = genai.Client(api_key=os.environ["GEMINI_API_KEY"])
-    models = [m for m in [os.getenv("GEMINI_MODEL")] if m] or ["gemini-flash-latest", "gemini-2.5-flash"]
+    client = genai.Client(
+        api_key=os.environ["GEMINI_API_KEY"],
+        http_options=types.HttpOptions(timeout=REQUEST_TIMEOUT_MS),
+    )
+    models = [os.getenv("GEMINI_MODEL") or DEFAULT_MODEL]
+    if os.getenv("GEMINI_FALLBACK_MODEL"):
+        models.append(os.environ["GEMINI_FALLBACK_MODEL"])
     config = types.GenerateContentConfig(
         tools=[types.Tool(google_search=types.GoogleSearch())],
         temperature=0.4,
     )
-    last_error = None
+    last_error: Exception | None = None
     for model in models:
-        for attempt in range(1, 4):
-            try:
-                print(f"Generating with {model} (attempt {attempt})...")
-                resp = client.models.generate_content(model=model, contents=PROMPT, config=config)
-                text = (resp.text or "").strip()
-                if len(text) > 300:
-                    return text.replace("**", "")
-                last_error = RuntimeError("Empty or too short response")
-            except Exception as e:  # noqa: BLE001
-                last_error = e
-                print(f"  failed: {e}")
-            time.sleep(10 * attempt)
+        try:
+            return _call_with_retry(client, model, config)
+        except ModelUnavailable as e:
+            last_error = e
+            log.error("Model not available, skipping: %s", e)
+        except errors.APIError as e:
+            last_error = e
+            if e.code in (401, 403):
+                break  # key problem: other models will fail the same way
+        except Exception as e:
+            last_error = e
     raise RuntimeError(f"Could not generate digest: {last_error}")
+
+
+# ---------- Fallback: plain headlines from RSS when AI summarization fails ----------
+
+FALLBACK_FEEDS = {
+    "🔐 CYBERSECURITY": [
+        "https://feeds.feedburner.com/TheHackersNews",
+        "https://www.bleepingcomputer.com/feed/",
+    ],
+    "💻 IT NEWS": ["https://www.theregister.com/headlines.atom"],
+    "🛠️ SYSADMIN": ["https://www.securityweek.com/feed/"],
+}
+
+FALLBACK_WORDS = [
+    ("Patch", "a small update that fixes a bug or security hole.", "Install the patch today.", "correção / atualização"),
+    ("Mitigation", "an action that reduces a risk but does not fully fix it.", "Apply the mitigation until the patch is out.", "mitigação"),
+    ("Breach", "when attackers get into a system and steal data.", "The company confirmed a data breach.", "violação / vazamento"),
+    ("Outage", "a time when a service stops working.", "The cloud outage lasted two hours.", "queda / interrupção"),
+    ("Deprecated", "still works, but will be removed in the future.", "This API is deprecated, use the new one.", "obsoleto / descontinuado"),
+    ("Rollback", "going back to the previous version after a problem.", "The update broke login, so we did a rollback.", "reversão"),
+    ("Threat actor", "a person or group that carries out cyberattacks.", "The threat actor used phishing emails.", "agente de ameaça"),
+]
+
+
+def _fetch_headlines(url: str, limit: int = 4) -> list[tuple[str, str]]:
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 daily-cyber-news"})
+    with urllib.request.urlopen(req, timeout=20) as r:
+        root = ET.fromstring(r.read())
+    items = []
+    for item in root.iter():
+        tag = item.tag.split("}")[-1]
+        if tag not in ("item", "entry"):
+            continue
+        title = link = ""
+        for child in item:
+            ctag = child.tag.split("}")[-1]
+            if ctag == "title":
+                title = (child.text or "").strip()
+            elif ctag == "link":
+                link = (child.text or child.get("href") or "").strip()
+        if title:
+            items.append((title, link))
+        if len(items) >= limit:
+            break
+    return items
+
+
+def build_fallback_digest(reason: str) -> str:
+    lines = [
+        f"Daily Cyber News - {TODAY}",
+        "⚠️ The AI summary failed today, so here are the latest headlines without explanations.",
+        f"(Reason: {reason[:300]})",
+    ]
+    for section, feeds in FALLBACK_FEEDS.items():
+        headlines: list[tuple[str, str]] = []
+        for feed in feeds:
+            try:
+                headlines += _fetch_headlines(feed)
+            except Exception as e:
+                log.error("RSS fetch failed: %s: %s", feed, e)
+        lines.append("")
+        lines.append(section)
+        if not headlines:
+            lines.append("No headlines available.")
+        for title, link in headlines:
+            lines.append(f"- {title}\n  {link}" if link else f"- {title}")
+    word, meaning, example, pt = FALLBACK_WORDS[datetime.now(BRT).toordinal() % len(FALLBACK_WORDS)]
+    lines += ["", "📚 WORD OF THE DAY", f"{word}: {meaning}", f'Example: "{example}"', f"In Portuguese: {pt}"]
+    return "\n".join(lines)
 
 
 def split_message(text: str, limit: int = 3900) -> list[str]:
@@ -112,20 +244,28 @@ def send_telegram(text: str) -> None:
             if not json.load(r).get("ok"):
                 raise RuntimeError(f"Telegram error on chunk {i}")
         time.sleep(0.7)
-    print(f"Sent {len(chunks)} message(s) to Telegram.")
+    log.info("Sent %d message(s) to Telegram.", len(chunks))
 
 
 def main() -> int:
+    used_fallback = False
     try:
         digest = generate_digest()
     except Exception as e:  # noqa: BLE001
-        send_telegram(f"⚠️ Daily Cyber News failed today ({TODAY}).\nError: {e}")
-        return 1
+        log.error("AI summarization failed, using RSS fallback: %s", e)
+        digest = build_fallback_digest(str(e))
+        used_fallback = True
     out = Path("digests") / f"digest-{TODAY_ISO}.txt"
     out.parent.mkdir(exist_ok=True)
     out.write_text(digest + "\n", encoding="utf-8")
-    print(f"Saved {out}")
-    send_telegram(digest)
+    log.info("Saved %s", out)
+    try:
+        send_telegram(digest)
+    except Exception as e:  # noqa: BLE001
+        log.error("Telegram delivery failed: %s", e)
+        return 1
+    if used_fallback:
+        log.warning("Delivered fallback digest (AI summary unavailable).")
     return 0
 
 

@@ -30,7 +30,11 @@ flowchart LR
    | `TELEGRAM_BOT_TOKEN` | your bot token |
    | `TELEGRAM_CHAT_ID` | your chat id |
 
-4. Optional **variable** `GEMINI_MODEL` (same page, *Variables* tab) to choose a specific model.
+4. Optional **variables** (same page, *Variables* tab):
+   - `GEMINI_MODEL`: primary model (default `gemini-3.5-flash-lite`)
+   - `GEMINI_FALLBACK_MODEL`: model tried if the primary one is unavailable
+
+   If the AI fails (after retries), the bot still sends the latest **RSS headlines** and a Word of the Day.
 5. Test it: **Actions → Daily Cyber News → Run workflow**.
 
 ## Change the time
