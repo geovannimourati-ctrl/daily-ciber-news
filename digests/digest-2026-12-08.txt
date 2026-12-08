@@ -1,0 +1,46 @@
+Daily Cyber News - December 08, 2026
+⚠️ The AI summary failed today, so here are the latest headlines without explanations.
+(Reason: Could not generate digest: gemini-3.5-flash-lite failed after 4 attempts: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits)
+
+🔐 CYBERSECURITY
+- 531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories
+  https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html
+- Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack
+  https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html
+- Cloud Infra Provider Latitude Shuts Down VMs, Urges Credential Rotation After Security Incident
+  https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html
+- 5 AI Attacks of 2026: What to Test on Your Website Now
+  https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html
+- Microsoft releases Windows 10 KB5134642 extended security update
+  https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5134642-extended-security-update/
+- Texas Workforce Commission down for days amid account hijack reports
+  https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/
+- Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days
+  https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/
+- New macOS malware hides remote access behind virtual display
+  https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/
+
+💻 IT NEWS
+- Nine-year-old Linux kernel bug could let attackers snoop, hijack network traffic
+  https://www.theregister.com/security/2026/12/08/nine-year-old-linux-kernel-bug-could-let-attackers-snoop-hijack-network-traffic/5315371
+- SQLite 3.55.0 ends the database's entirely human-written run
+  https://www.theregister.com/databases/2026/12/08/sqlite-3550-ends-the-databases-entirely-human-written-run/5315367
+- LLMs are driving Lisp OS experimentation
+  https://www.theregister.com/software/2026/12/08/llms-are-driving-lisp-os-experimentation/5315291
+- Fortra pulls Cobalt Strike licenses after suspected AI-powered intrusion
+  https://www.theregister.com/security/2026/12/08/fortra-pulls-cobalt-strike-licenses-after-suspected-ai-powered-intrusion/5315353
+
+🛠️ SYSADMIN
+- Microsoft’s December Patches Fix 1,300 Flaws but Not the Exchange Zero-Day
+  https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/
+- Kora Security Emerges From Stealth Mode With $20 Million in Funding
+  https://www.securityweek.com/kora-security-emerges-from-stealth-mode-with-20-million-in-funding/
+- Cyberattacks on Our Food Supply: Refrigeration Hacks, AI & Agricultural Cybersecurity
+  https://www.securityweek.com/cyberattacks-on-our-food-supply-refrigeration-hacks-ai-agricultural-cybersecurity/
+- SAP Patches Critical Flaws on December 2026 Patch Day
+  https://www.securityweek.com/sap-patches-critical-flaws-on-december-2026-patch-day/
+
+📚 WORD OF THE DAY
+Breach: when attackers get into a system and steal data.
+Example: "The company confirmed a data breach."
+In Portuguese: violação / vazamento
