@@ -1,0 +1,46 @@
+Daily Cyber News - December 09, 2026
+⚠️ The AI summary failed today, so here are the latest headlines without explanations.
+(Reason: Could not generate digest: gemini-3.5-flash-lite failed after 4 attempts: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits)
+
+🔐 CYBERSECURITY
+- Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign
+  https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html
+- 26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian
+  https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html
+- New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs
+  https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html
+- Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root
+  https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html
+- HashiCorp confirms Terraform cloud breach, suspends services
+  https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/
+- Bare metal host Latitude.sh breach led to customer server hacks
+  https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/
+- ClickFix attacks install OpenCode AI agent to steal victim’s data
+  https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/
+- Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE
+  https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/
+
+💻 IT NEWS
+- From space, cloud computing looks like cloud polluting
+  https://www.theregister.com/ai-and-ml/2026/12/09/from-space-cloud-computing-looks-like-cloud-polluting/5315712
+- Critical Microsoft NemesIIS bug under widespread attack just hours after disclosure
+  https://www.theregister.com/security/2026/12/09/critical-microsoft-nemesiis-bug-under-widespread-attack-just-hours-after-disclosure/5315704
+- Windows Subsystem for macOS: A cheeky new way to run Mac apps on Windows
+  https://www.theregister.com/os-platforms/2026/12/09/windows-subsystem-for-macos-a-cheeky-new-way-to-run-mac-apps-on-windows/5315676
+- NASA bids farewell to Mars Odyssey after a quarter-century in orbit
+  https://www.theregister.com/science/2026/12/09/nasa-bids-farewell-to-mars-odyssey-after-a-quarter-century-in-orbit/5315629
+
+🛠️ SYSADMIN
+- Hackers Target Ivanti ITSM a Day After Max-Severity Flaw Comes to Light
+  https://www.securityweek.com/hackers-target-ivanti-itsm-a-day-after-max-severity-flaw-comes-to-light/
+- Australia Post Data Breach Impacts 5.3 Million People
+  https://www.securityweek.com/australia-post-data-breach-impacts-5-3-million-people/
+- ICS Patch Tuesday: Siemens, Schneider Close Out the Year
+  https://www.securityweek.com/ics-patch-tuesday-siemens-schneider-close-out-the-year/
+- Cobalt Strike Licenses Revoked After Mysterious Fortra Security Incident
+  https://www.securityweek.com/cobalt-strike-licenses-revoked-after-mysterious-fortra-security-incident/
+
+📚 WORD OF THE DAY
+Outage: a time when a service stops working.
+Example: "The cloud outage lasted two hours."
+In Portuguese: queda / interrupção
