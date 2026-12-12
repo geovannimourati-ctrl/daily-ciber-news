@@ -1,0 +1,46 @@
+Daily Cyber News - December 11, 2026
+⚠️ The AI summary failed today, so here are the latest headlines without explanations.
+(Reason: Could not generate digest: gemini-3.5-flash-lite failed after 4 attempts: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits)
+
+🔐 CYBERSECURITY
+- Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data
+  https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html
+- Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers
+  https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html
+- Inside Pentera Apps: How an AI Agent Reasons Through an Attack
+  https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html
+- GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories
+  https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html
+- Ryanair data breach at payment provider impacts 500,000 passengers
+  https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/
+- Logitech Harmony cloud outage leaves TV remotes unusable for days
+  https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/
+- Czech government shuts down IT systems to contain cyberattack
+  https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/
+- Unpatched critical orjson Python library flaws allow code execution
+  https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/
+
+💻 IT NEWS
+- Meta, Nvidia team up to juice PyTorch training performance for Muse
+  https://www.theregister.com/systems/2026/12/11/meta-nvidia-team-up-to-juice-pytorch-training-performance-for-muse/5316245
+- Crypto-wizards beg OpenAI and Anthropic for access to latest super-models
+  https://www.theregister.com/ai-and-ml/2026/12/11/crypto-wizards-beg-openai-and-anthropic-for-access-to-latest-super-models/5316228
+- Another critical Microsoft IIS zero-day under attack as crims keep hammering NemesIIS
+  https://www.theregister.com/security/2026/12/11/another-critical-microsoft-iis-zero-day-under-attack-as-crims-keep-hammering-nemesiis/5316222
+- GitLab caught prompt-injecting its users with instructions to use its tools, follow rules
+  https://www.theregister.com/security/2026/12/11/gitlab-caught-prompt-injecting-its-users-with-instructions-to-use-its-tools-follow-rules/5316189
+
+🛠️ SYSADMIN
+- In Other News: Cyber Command Hack, Celebrity Passports Exposed, Chinese Car Ban
+  https://www.securityweek.com/in-other-news-cyber-command-hack-celebrity-passports-exposed-chinese-car-ban/
+- Your Board Knows the Cybersecurity Budget. Does It Know the Recovery Time?
+  https://www.securityweek.com/your-board-knows-the-cybersecurity-budget-does-it-know-the-recovery-time/
+- IBM Eyes $30 Billion Quantum Business as Pressure Mounts to Modernize Encryption
+  https://www.securityweek.com/ibm-eyes-30-billion-quantum-business-as-pressure-mounts-to-modernize-encryption/
+- GitHub Confirms Customer Data Stolen in May Cyberattack
+  https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/
+
+📚 WORD OF THE DAY
+Rollback: going back to the previous version after a problem.
+Example: "The update broke login, so we did a rollback."
+In Portuguese: reversão
