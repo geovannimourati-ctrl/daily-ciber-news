@@ -1,0 +1,46 @@
+Daily Cyber News - December 15, 2026
+⚠️ The AI summary failed today, so here are the latest headlines without explanations.
+(Reason: Could not generate digest: gemini-3.5-flash-lite failed after 4 attempts: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits)
+
+🔐 CYBERSECURITY
+- Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication
+  https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html
+- Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown
+  https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html
+- ⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More
+  https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html
+- Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks
+  https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html
+- Hackers poison Popup Maker plugin feed to backdoor WordPress websites
+  https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/
+- Official Windows Mailbird installer compromised to push malware
+  https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/
+- Critical Python fastcore flaw unpatched 5 months after disclosure
+  https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/
+- Akira ransomware disrupted in global takedown of 300 servers, domains
+  https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/
+
+💻 IT NEWS
+- Cloudflare says the world doesn’t have enough CPUs to run agents, so it wants to use yours
+  https://www.theregister.com/systems/2026/12/15/cloudflare-says-the-world-doesnt-have-enough-cpus-to-run-agents-so-it-wants-to-use-yours/5316603
+- Pack a parachute: OpenAI Skydive aims to get you jumping into agentic PC ops
+  https://www.theregister.com/ai-and-ml/2026/12/15/pack-a-parachute-openai-skydive-aims-to-get-you-jumping-into-agentic-pc-ops/5316574
+- AFRINIC exits receivership as court finds election results stand
+  https://www.theregister.com/legal/2026/12/14/afrinic-exits-receivership-as-court-finds-election-results-stand/5316562
+- Meta is ripping books apart to scan them in a desperate bid to catch up with AI competitors
+  https://www.theregister.com/ai-and-ml/2026/12/14/meta-is-ripping-books-apart-to-scan-them-in-a-desperate-bid-to-catch-up-with-ai-competitors/5316523
+
+🛠️ SYSADMIN
+- Suspected Kazu Ransomware Operator Arrested in Morocco
+  https://www.securityweek.com/suspected-kazu-ransomware-operator-arrested-in-morocco/
+- Medical Imaging Giant RadNet Discloses Multiple Cybersecurity Incidents
+  https://www.securityweek.com/medical-imaging-giant-radnet-discloses-multiple-cybersecurity-incidents/
+- Critical Vite Vulnerability Exploited Before CVE Publication
+  https://www.securityweek.com/critical-vite-vulnerability-exploited-before-cve-publication/
+- Social Security Administration Cuts Off Some Computer Connections From States Amid Cyberattacks
+  https://www.securityweek.com/social-security-administration-cuts-off-some-computer-connections-from-states-amid-cyberattacks/
+
+📚 WORD OF THE DAY
+Breach: when attackers get into a system and steal data.
+Example: "The company confirmed a data breach."
+In Portuguese: violação / vazamento
