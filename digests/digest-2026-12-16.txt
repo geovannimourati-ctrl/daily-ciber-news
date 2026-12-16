@@ -1,0 +1,46 @@
+Daily Cyber News - December 16, 2026
+⚠️ The AI summary failed today, so here are the latest headlines without explanations.
+(Reason: Could not generate digest: gemini-3.5-flash-lite failed after 4 attempts: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits)
+
+🔐 CYBERSECURITY
+- Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs
+  https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html
+- Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC
+  https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html
+- Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses
+  https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html
+- 2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027
+  https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html
+- Hackers breach Redsys payment gateway, 500,000 credit cards exposed
+  https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/
+- AI-powered attack hijacked DEUTZ SerDia updates to push infostealer
+  https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/
+- Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks
+  https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/
+- Trend Micro discloses data breach after NemesIIS attacks
+  https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/
+
+💻 IT NEWS
+- OpenAI floats a technique that makes exploits become more effective as they run
+  https://www.theregister.com/ai-and-ml/2026/12/16/openai-floats-a-technique-that-makes-exploits-become-more-effective-as-they-run/5316880
+- Critical VMware vCenter auth-bypass bug exploited to hijack SSO directory and steal secrets
+  https://www.theregister.com/security/2026/12/15/critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-sso-directory-and-steal-secrets/5316858
+- Researcher forfeits bug bounty, publishes iOS sandbox escape zero day
+  https://www.theregister.com/security/2026/12/15/researcher-forfeits-bug-bounty-publishes-ios-sandbox-escape-zero-day/5316850
+- I spy with my little AI
+  https://www.theregister.com/ai-and-ml/2026/12/15/i-spy-with-my-little-ai/5316838
+
+🛠️ SYSADMIN
+- Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round
+  https://www.securityweek.com/doppel-hits-1-25-billion-valuation-with-150-million-series-d-round/
+- Aurascape Raises $55 Million in Series B Funding
+  https://www.securityweek.com/aurascape-raises-55-million-in-series-b-funding/
+- Cyberattack Leaves Shelves Empty and Halts Online Shopping at Australia’s Woolworths Grocery Stores
+  https://www.securityweek.com/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores/
+- EU Sanctions Iranian Hackers Over Supermarket Refrigerator Attacks
+  https://www.securityweek.com/eu-sanctions-iranian-hackers-over-supermarket-refrigerator-attacks/
+
+📚 WORD OF THE DAY
+Outage: a time when a service stops working.
+Example: "The cloud outage lasted two hours."
+In Portuguese: queda / interrupção
