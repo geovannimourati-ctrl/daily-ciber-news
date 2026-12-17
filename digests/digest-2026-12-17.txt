@@ -1,0 +1,46 @@
+Daily Cyber News - December 17, 2026
+⚠️ The AI summary failed today, so here are the latest headlines without explanations.
+(Reason: Could not generate digest: gemini-3.5-flash-lite failed after 4 attempts: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits)
+
+🔐 CYBERSECURITY
+- PHP Patches Five Critical Flaws, Including Two Decades-Old Apache Command Execution Bugs
+  https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html
+- AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment
+  https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html
+- AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical
+  https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html
+- Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests
+  https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html
+- NemesIIS exploitation: From reconnaissance to ransomware
+  https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/
+- Hackers now exploit max-severity SAP NetWeaver flaw in attacks
+  https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/
+- TikTok fined $2 bilion in Europe over addictive design
+  https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/
+- Microsoft: Users may need to reinstall Windows to fix update failures
+  https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/
+
+💻 IT NEWS
+- Happy New Year! Exchange Online to start blocking SMTP Basic Auth in January
+  https://www.theregister.com/saas/2026/12/17/happy-new-year-exchange-online-to-start-blocking-smtp-basic-auth-in-january/5317272
+- Google agrees $1B payout after switching Gemini on for kids
+  https://www.theregister.com/ai-and-ml/2026/12/17/google-agrees-1b-payout-after-switching-gemini-on-for-kids/5317278
+- MySQL database dump left online for anyone to download
+  https://www.theregister.com/security/2026/12/17/mysql-database-dump-left-online-for-anyone-to-download/5317143
+- Hackers net Liverpool FC fans' personal data in Yotpo break-in
+  https://www.theregister.com/security/2026/12/17/hackers-net-liverpool-fc-fans-personal-data-in-yotpo-break-in/5317253
+
+🛠️ SYSADMIN
+- Redis Development Systems Hacked, Customer Data Exposed
+  https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/
+- US Justice Department Reportedly Hacked via NemesIIS Vulnerability
+  https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/
+- Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability
+  https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/
+- Abbott Data Breach Reportedly Impacts 14.5 Million People
+  https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/
+
+📚 WORD OF THE DAY
+Deprecated: still works, but will be removed in the future.
+Example: "This API is deprecated, use the new one."
+In Portuguese: obsoleto / descontinuado
