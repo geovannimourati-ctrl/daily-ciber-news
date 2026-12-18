@@ -1,0 +1,46 @@
+Daily Cyber News - December 18, 2026
+⚠️ The AI summary failed today, so here are the latest headlines without explanations.
+(Reason: Could not generate digest: gemini-3.5-flash-lite failed after 4 attempts: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits)
+
+🔐 CYBERSECURITY
+- Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft
+  https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html
+- Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors
+  https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html
+- How to Prove Your AI Guardrails Stop Real Attacks
+  https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html
+- Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0
+  https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html
+- Chatbots Are Your Frontline and Your Biggest Risk
+  https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/
+- New Barracuda ESG vulnerability exploited in zero-day attacks
+  https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/
+- Deloitte data breach exposed info of nearly 390,000 employees
+  https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/
+- SonicWall warns of critical SMA1000 flaw targeted in attacks
+  https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/
+
+💻 IT NEWS
+- 1Password to ditch corporate Linux devices after bogus job interview led to breach
+  https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662
+- Qualcomm puts Alphawave jobs on the chopping block a year after $2.4B takeover
+  https://www.theregister.com/systems/2026/12/18/qualcomm-puts-alphawave-jobs-on-the-chopping-block-a-year-after-24b-takeover/5317696
+- 'Techflation' will swallow much of next year's IT budget increases
+  https://www.theregister.com/on-prem/2026/12/18/techflation-will-swallow-much-of-next-years-it-budget-increases/5317619
+- Three UK councils suffer disruption amid suspected NemesIIS fallout
+  https://www.theregister.com/security/2026/12/18/three-uk-councils-suffer-disruption-amid-suspected-nemesiis-fallout/5317639
+
+🛠️ SYSADMIN
+- In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft
+  https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/
+- Fake Job Interview Led to 1Password Data Breach
+  https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/
+- Microsoft Security Scan Triggered Major Azure Outage
+  https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/
+- Palo Alto Networks Confirms Clutch Security Deal Following Reported $500M Talks
+  https://www.securityweek.com/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks/
+
+📚 WORD OF THE DAY
+Rollback: going back to the previous version after a problem.
+Example: "The update broke login, so we did a rollback."
+In Portuguese: reversão
