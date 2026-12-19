@@ -1,0 +1,46 @@
+Daily Cyber News - December 19, 2026
+⚠️ The AI summary failed today, so here are the latest headlines without explanations.
+(Reason: Could not generate digest: gemini-3.5-flash-lite failed after 4 attempts: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits)
+
+🔐 CYBERSECURITY
+- Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP
+  https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html
+- Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA
+  https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html
+- Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers
+  https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html
+- New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks
+  https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html
+- Quest Diagnostics breach exposes health data of 2.45 million patients
+  https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/
+- FreshBooks takes accounting platform offline after security threat
+  https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/
+- Polish energy giants hit by cyberattacks disrupting gas station sales
+  https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/
+- Side-channel attack could leak 1Password vault data to any site
+  https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/
+
+💻 IT NEWS
+- Never-before-seen cyberweapon used in US water system attacks
+  https://www.theregister.com/security/2026/12/19/never-before-seen-cyberweapon-used-in-us-water-system-attacks/5317848
+- British space worms splash down to help long-term space missions
+  https://www.theregister.com/science/2026/12/19/british-space-worms-splash-down-to-help-long-term-space-missions/5317706
+- Perplexity's new agent collaborates with a medley of models
+  https://www.theregister.com/ai-and-ml/2026/12/18/perplexitys-new-agent-collaborates-with-a-medley-of-models/5317816
+- Open-weight models as good as frontier LLMs for diagnosing outages
+  https://www.theregister.com/ai-and-ml/2026/12/18/open-weight-models-as-good-as-frontier-llms-for-diagnosing-outages/5317820
+
+🛠️ SYSADMIN
+- Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks
+  https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/
+- Russian Jailed in US for Role in ICS Hacking Spree
+  https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/
+- In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft
+  https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/
+- Fake Job Interview Led to 1Password Data Breach
+  https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/
+
+📚 WORD OF THE DAY
+Threat actor: a person or group that carries out cyberattacks.
+Example: "The threat actor used phishing emails."
+In Portuguese: agente de ameaça
