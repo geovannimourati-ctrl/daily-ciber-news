@@ -1,0 +1,46 @@
+Daily Cyber News - December 22, 2026
+⚠️ The AI summary failed today, so here are the latest headlines without explanations.
+(Reason: Could not generate digest: gemini-3.5-flash-lite failed after 4 attempts: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits)
+
+🔐 CYBERSECURITY
+- Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials
+  https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html
+- Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities
+  https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html
+- Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym
+  https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html
+- OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access
+  https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html
+- USPS confirms cyberattack after 'The Cabal' claims data theft
+  https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/
+- Archetyp dark web marketplace admin gets nine years in prison
+  https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/
+- Ivanti shuts down ITSM cloud services after AI-driven cyberattack
+  https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/
+- Apple patches MobileBackup zero-day flaw exploited in attacks
+  https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/
+
+💻 IT NEWS
+- Memory-centric design helps AI data centers work smarter, not harder
+  https://www.theregister.com/storage/2026/12/22/partner-content-memory-centric-design-helps-ai-data-centers-work-smarter-not-harder/5317244
+- Why and how <span data-lab-italic_desktop="italic" class="italic m-italic">The Register</span> created new hardware benchmarks to test CPUs, laptops, and workstations for the AI age
+  https://www.theregister.com/systems/2026/12/22/why-and-how-the-register-created-new-hardware-benchmarks-to-test-cpus-laptops-and-workstations-for-the-ai-age/5318029
+- Italy probes Google and Microsoft over moving subscription goalposts
+  https://www.theregister.com/saas/2026/12/22/italy-probes-google-and-microsoft-over-moving-subscription-goalposts/5318161
+- AI layoffs could deprive the UK of enough tax to pay all the bills
+  https://www.theregister.com/ai-and-ml/2026/12/22/ai-layoffs-could-deprive-the-uk-of-enough-tax-to-pay-all-the-bills/5317982
+
+🛠️ SYSADMIN
+- Game Over: Continue?
+  https://www.securityweek.com/game-over-continue/
+- OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code
+  https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/
+- Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks
+  https://www.securityweek.com/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks/
+- 1 Million Email Addresses Exposed in Nestle Data Breach
+  https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/
+
+📚 WORD OF THE DAY
+Breach: when attackers get into a system and steal data.
+Example: "The company confirmed a data breach."
+In Portuguese: violação / vazamento
