@@ -1,0 +1,46 @@
+Daily Cyber News - December 24, 2026
+⚠️ The AI summary failed today, so here are the latest headlines without explanations.
+(Reason: Could not generate digest: gemini-3.5-flash-lite failed after 4 attempts: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits)
+
+🔐 CYBERSECURITY
+- Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals
+  https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html
+- ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories
+  https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html
+- Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure
+  https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html
+- Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw
+  https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html
+- KFC Japan warns of data breach affecting up to 17.45 million customers
+  https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/
+- PaperCut NG, MF servers targeted in AI-assisted zero-day attacks
+  https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/
+- Microsoft shares mitigations for unpatched Windows SMB flaw
+  https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/
+- MongoDB warns of critical flaw enabling admin password resets
+  https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/
+
+💻 IT NEWS
+- Curiosity rover breaks Opportunity's record for longest operating Mars surface mission
+  https://www.theregister.com/science/2026/12/24/curiosity-rover-breaks-opportunitys-record-for-longest-operating-mars-surface-mission/5318410
+- BSOD calls timeout on basketball machine
+  https://www.theregister.com/offbeat/2026/12/24/bsod-calls-timeout-on-basketball-machine/5318389
+- Hacker couple stole CEO's business phone number by sweet-talking the carrier's customer service agent
+  https://www.theregister.com/security/2026/12/24/hacker-couple-stole-ceos-business-phone-number-by-sweet-talking-the-carriers-customer-service-agent/5318323
+- Microsoft gives admins some festive cheer with a long-awaited Office sign-in fix
+  https://www.theregister.com/os-platforms/2026/12/24/microsoft-gives-admins-some-festive-cheer-with-a-long-awaited-office-sign-in-fix/5318379
+
+🛠️ SYSADMIN
+- CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days
+  https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/
+- Three Movable Type Vulnerabilities Exploited in Attacks
+  https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/
+- ScyllaDB Cloud Breach Exposes Customer Data and Source Code
+  https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/
+- Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal
+  https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/
+
+📚 WORD OF THE DAY
+Deprecated: still works, but will be removed in the future.
+Example: "This API is deprecated, use the new one."
+In Portuguese: obsoleto / descontinuado
