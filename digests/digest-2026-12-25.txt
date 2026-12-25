@@ -1,0 +1,46 @@
+Daily Cyber News - December 25, 2026
+⚠️ The AI summary failed today, so here are the latest headlines without explanations.
+(Reason: Could not generate digest: gemini-3.5-flash-lite failed after 4 attempts: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits)
+
+🔐 CYBERSECURITY
+- Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords
+  https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html
+- Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track
+  https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html
+- iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap
+  https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html
+- Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL
+  https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html
+- Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux
+  https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/
+- Singapore healthcare data breach impacts 1.1 million people
+  https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/
+- KFC Japan warns of data breach affecting up to 17.45 million customers
+  https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/
+- PaperCut NG, MF servers targeted in AI-assisted zero-day attacks
+  https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/
+
+💻 IT NEWS
+- BOFH: O Christmas tree, O Christmas tree, how lethal are your branches
+  https://www.theregister.com/bofh/2026/12/25/bofh-o-christmas-tree-o-christmas-tree-how-lethal-are-your-branches/5316958
+- Dutch court bans Meta 'pervert glasses'
+  https://www.theregister.com/personal-tech/2026/12/24/dutch-court-bans-meta-pervert-glasses/5318437
+- ARTEX agents posed as an Air Force colonel to self-register on a DoD platform
+  https://www.theregister.com/security/2026/12/24/artex-agents-posed-as-an-air-force-colonel-to-self-register-on-a-dod-platform/5318429
+- South Korean memory giant SK Hynix earmarks $10B for AI expansion
+  https://www.theregister.com/systems/2026/12/24/south-korean-memory-giant-sk-hynix-earmarks-10b-for-ai-expansion/5318424
+
+🛠️ SYSADMIN
+- In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw
+  https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/
+- CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days
+  https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/
+- Three Movable Type Vulnerabilities Exploited in Attacks
+  https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/
+- ScyllaDB Cloud Breach Exposes Customer Data and Source Code
+  https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/
+
+📚 WORD OF THE DAY
+Rollback: going back to the previous version after a problem.
+Example: "The update broke login, so we did a rollback."
+In Portuguese: reversão
