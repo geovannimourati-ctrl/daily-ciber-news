@@ -1,0 +1,46 @@
+Daily Cyber News - December 26, 2026
+⚠️ The AI summary failed today, so here are the latest headlines without explanations.
+(Reason: Could not generate digest: gemini-3.5-flash-lite failed after 4 attempts: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits)
+
+🔐 CYBERSECURITY
+- Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs
+  https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html
+- WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data
+  https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html
+- INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects
+  https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html
+- Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites
+  https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html
+- Kali Linux 2026.4 released with 5 new tools, GNOME 51
+  https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/
+- Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux
+  https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/
+- Singapore healthcare data breach impacts 1.1 million people
+  https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/
+- KFC Japan warns of data breach affecting up to 17.45 million customers
+  https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/
+
+💻 IT NEWS
+- If you must vibe code, here are some projects we'd like to see
+  https://www.theregister.com/ai-and-ml/2026/12/26/an-amiga-workbench-like-desktop-for-linux-would-be-great-fun-and-other-cool-llm-ideas/5308528
+- BOFH: O Christmas tree, O Christmas tree, how lethal are your branches
+  https://www.theregister.com/bofh/2026/12/25/bofh-o-christmas-tree-o-christmas-tree-how-lethal-are-your-branches/5316958
+- Dutch court bans Meta 'pervert glasses'
+  https://www.theregister.com/personal-tech/2026/12/24/dutch-court-bans-meta-pervert-glasses/5318437
+- ARTEX agents posed as an Air Force colonel to self-register on a DoD platform
+  https://www.theregister.com/security/2026/12/24/artex-agents-posed-as-an-air-force-colonel-to-self-register-on-a-dod-platform/5318429
+
+🛠️ SYSADMIN
+- In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw
+  https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/
+- CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days
+  https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/
+- Three Movable Type Vulnerabilities Exploited in Attacks
+  https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/
+- ScyllaDB Cloud Breach Exposes Customer Data and Source Code
+  https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/
+
+📚 WORD OF THE DAY
+Threat actor: a person or group that carries out cyberattacks.
+Example: "The threat actor used phishing emails."
+In Portuguese: agente de ameaça
