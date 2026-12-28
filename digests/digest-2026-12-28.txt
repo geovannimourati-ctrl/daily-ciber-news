@@ -1,0 +1,46 @@
+Daily Cyber News - December 28, 2026
+⚠️ The AI summary failed today, so here are the latest headlines without explanations.
+(Reason: Could not generate digest: gemini-3.5-flash-lite failed after 4 attempts: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits)
+
+🔐 CYBERSECURITY
+- ⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More
+  https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html
+- React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget
+  https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html
+- Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation
+  https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html
+- CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo
+  https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html
+- Mistral AI discloses breach, asks users to rotate credentials
+  https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/
+- Anthropic removes Claude app system scanner after privacy backlash
+  https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/
+- Microsoft to disable Exchange Online basic auth by default in January
+  https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/
+- Microsoft Teams now lets admins block custom file extensions
+  https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/
+
+💻 IT NEWS
+- Hollywood-style cyberattacks became a reality in 2026, thanks to AI
+  https://www.theregister.com/security/2026/12/28/hollywood-style-cyberattacks-became-a-reality-in-2026-thanks-to-ai/5318335
+- Airbus files 10-year flight plan to herd 100+ SAP systems into the cloud
+  https://www.theregister.com/databases/2026/12/28/airbus-files-10-year-flight-plan-to-herd-100-sap-systems-into-the-cloud/5315361
+- What evil lurks in the hearts of LLMs? AI forensics is on the case
+  https://www.theregister.com/columnists/2026/12/28/what-evil-lurks-in-the-hearts-of-llms-ai-forensics-is-on-the-case/5316953
+- Former Microsoft tester recalls the bugs that kept Windows printing on hold
+  https://www.theregister.com/software/2026/12/27/former-microsoft-tester-recalls-the-bugs-that-kept-windows-printing-on-hold/5309834
+
+🛠️ SYSADMIN
+- Mistral AI Discloses Security Breach Affecting Vibe Users
+  https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/
+- UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack
+  https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/
+- Blackboard Breach Triggers Global Learning Platform Outage
+  https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/
+- Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns
+  https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/
+
+📚 WORD OF THE DAY
+Mitigation: an action that reduces a risk but does not fully fix it.
+Example: "Apply the mitigation until the patch is out."
+In Portuguese: mitigação
