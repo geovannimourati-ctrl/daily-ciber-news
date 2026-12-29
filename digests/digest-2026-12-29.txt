@@ -1,0 +1,46 @@
+Daily Cyber News - December 29, 2026
+⚠️ The AI summary failed today, so here are the latest headlines without explanations.
+(Reason: Could not generate digest: gemini-3.5-flash-lite failed after 4 attempts: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits)
+
+🔐 CYBERSECURITY
+- New "BunkerBuster" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules
+  https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html
+- Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code
+  https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html
+- A Defensive Framework to Mitigate Agentic Attacks
+  https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html
+- CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws
+  https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html
+- Wyoming declares state of emergency after flood of cyberattacks
+  https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/
+- Google confirms hackers stole Gemini 4 AI model code in breach
+  https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/
+- Hidden Claude Code data collector used on less than 10% of users
+  https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/
+- Red Hat takes Ansible Galaxy offline following security breach
+  https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/
+
+💻 IT NEWS
+- HPE boss says there's no AI bubble, just a possible shortage of bottomless money
+  https://www.theregister.com/ai-and-ml/2026/12/29/hpe-boss-says-theres-no-ai-bubble-just-a-possible-shortage-of-bottomless-money/5317461
+- How I vibe-coded local replacements to several important work apps to save hundreds of dollars a year
+  https://www.theregister.com/ai-and-ml/2026/12/29/how-i-vibe-coded-local-replacements-to-several-important-work-apps-to-save-hundreds-of-dollars-a-year/5316195
+- Efficiency, economics, and physics: 3 reasons for the mini-boom in HPC cooling systems
+  https://www.theregister.com/hpc/2026/12/29/efficiency-economics-and-physics-3-reasons-for-the-mini-boom-in-hpc-cooling-systems/5312472
+- AWS has a new way to hike prices, and GPUs may just be the beginning
+  https://www.theregister.com/columnists/2026/12/29/aws-has-a-new-way-to-hike-prices-and-gpus-may-just-be-the-beginning/5318535
+
+🛠️ SYSADMIN
+- CISO Conversations: James Blake, CISO of CISOs
+  https://www.securityweek.com/ciso-conversations-james-blake-ciso-of-cisos/
+- Red Hat Investigating Ansible Galaxy Hack
+  https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/
+- Citrix Cloud Service Hacked via Known Apache Vulnerability
+  https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/
+- HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure
+  https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/
+
+📚 WORD OF THE DAY
+Breach: when attackers get into a system and steal data.
+Example: "The company confirmed a data breach."
+In Portuguese: violação / vazamento
