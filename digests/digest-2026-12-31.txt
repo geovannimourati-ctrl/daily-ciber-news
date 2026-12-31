@@ -1,0 +1,46 @@
+Daily Cyber News - December 31, 2026
+⚠️ The AI summary failed today, so here are the latest headlines without explanations.
+(Reason: Could not generate digest: gemini-3.5-flash-lite failed after 4 attempts: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits)
+
+🔐 CYBERSECURITY
+- ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks
+  https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html
+- GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions
+  https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html
+- Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft
+  https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html
+- CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut
+  https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html
+- Anthropic confirms failed cyberattacks amid Google AI breach
+  https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/
+- Vail Resorts data breach exposed personal info of 8.9 million guests
+  https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/
+- Zoho confirms data breach after hackers compromise employee accounts
+  https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/
+- New Vim flaw allows Linux, macOS command execution when opening files
+  https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/
+
+💻 IT NEWS
+- ManxOS steps onto the stage to honor the Isle of Man
+  https://www.theregister.com/os-platforms/2026/12/31/manxos-steps-onto-the-stage-to-honor-the-isle-of-man/5318738
+- Ladybird browser flies onto Windows
+  https://www.theregister.com/software/2026/12/31/ladybird-browser-flies-onto-windows/5318719
+- Pushing 50, Voyager 1 returns to science operations
+  https://www.theregister.com/science/2026/12/31/pushing-50-voyager-1-returns-to-science-operations/5318713
+- Acorn A3000 finds new life in a modern desktop companion
+  https://www.theregister.com/offbeat/2026/12/31/acorn-a3000-finds-new-life-in-a-modern-desktop-companion/5318707
+
+🛠️ SYSADMIN
+- In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor
+  https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/
+- Third VMware vCenter Flaw Flagged as Exploited in Two Months
+  https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/
+- Zoho Customer Data Exfiltrated in Social Engineering Attack
+  https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack/
+- US Government Names Crypto Algorithms at Risk From AI Discoveries
+  https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries/
+
+📚 WORD OF THE DAY
+Deprecated: still works, but will be removed in the future.
+Example: "This API is deprecated, use the new one."
+In Portuguese: obsoleto / descontinuado
