@@ -1,0 +1,46 @@
+Daily Cyber News - January 01, 2027
+⚠️ The AI summary failed today, so here are the latest headlines without explanations.
+(Reason: Could not generate digest: gemini-3.5-flash-lite failed after 4 attempts: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits)
+
+🔐 CYBERSECURITY
+- AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count
+  https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html
+- ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates
+  https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html
+- Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years
+  https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html
+- Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets
+  https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html
+- New iOS exploit kit "d0wnp0ur" targets iPhones to steal session cookies
+  https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/
+- Virginia declares state of emergency over escalating AI cyberattacks
+  https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/
+- Anthropic confirms failed cyberattacks amid Google AI breach
+  https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/
+- Vail Resorts data breach exposed personal info of 8.9 million guests
+  https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/
+
+💻 IT NEWS
+- Meet Blood, an agent-first programming language coders actually enjoy
+  https://www.theregister.com/devops/2027/01/01/meet-blood-an-agent-first-programming-language-coders-actually-enjoy/5318776
+- The rise of the alt AI accelerators
+  https://www.theregister.com/hpc/2027/01/01/the-rise-of-the-alt-ai-accelerators/5313280
+- Linux Mint and Deepin both turn 27 amid distro release flurry
+  https://www.theregister.com/os-platforms/2027/01/01/linux-mint-and-deepin-both-turn-27-amid-distro-release-flurry/5318731
+- No needle needed! Play your records with an iPhone camera and GPT instead
+  https://www.theregister.com/offbeat/2026/12/31/no-needle-needed-play-your-records-with-an-iphone-camera-and-gpt-instead/5318770
+
+🛠️ SYSADMIN
+- In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor
+  https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/
+- Third VMware vCenter Flaw Flagged as Exploited in Two Months
+  https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/
+- Zoho Customer Data Exfiltrated in Social Engineering Attack
+  https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack/
+- US Government Names Crypto Algorithms at Risk From AI Discoveries
+  https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries/
+
+📚 WORD OF THE DAY
+Rollback: going back to the previous version after a problem.
+Example: "The update broke login, so we did a rollback."
+In Portuguese: reversão
