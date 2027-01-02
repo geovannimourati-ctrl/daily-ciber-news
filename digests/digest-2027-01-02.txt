@@ -1,0 +1,46 @@
+Daily Cyber News - January 02, 2027
+⚠️ The AI summary failed today, so here are the latest headlines without explanations.
+(Reason: Could not generate digest: gemini-3.5-flash-lite failed after 4 attempts: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits)
+
+🔐 CYBERSECURITY
+- Alby Confirms Bitcoin Theft From Cloud Wallets, Tells Linked Self-Hosted Hubs to Shut Down
+  https://thehackernews.com/2027/01/alby-confirms-bitcoin-theft-from-cloud.html
+- Hackers Harvest 23,900+ WhatsApp Business Tokens to Text Customers as Real Businesses
+  https://thehackernews.com/2027/01/hackers-harvest-23900-whatsapp-business.html
+- Hackers Breach AlmaLinux Bug Tracker via Suspected Zero-Day in MantisBT Software
+  https://thehackernews.com/2027/01/hackers-breach-almalinux-bug-tracker.html
+- New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction
+  https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html
+- The biggest cybersecurity and cyberattack stories of 2026
+  https://www.bleepingcomputer.com/news/security/the-biggest-cybersecurity-and-cyberattack-stories-of-2026/
+- New iOS exploit kit "d0wnp0ur" targets iPhones to steal session cookies
+  https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/
+- Virginia declares state of emergency over escalating AI cyberattacks
+  https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/
+- Anthropic confirms failed cyberattacks amid Google AI breach
+  https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/
+
+💻 IT NEWS
+- As AI cranks up datacenter voltage, solid-state transformers take the strain
+  https://www.theregister.com/on-prem/2027/01/02/as-ai-cranks-up-datacenter-voltage-solid-state-transformers-take-the-strain/5317741
+- Meet Blood, an agent-first programming language coders actually enjoy
+  https://www.theregister.com/devops/2027/01/01/meet-blood-an-agent-first-programming-language-coders-actually-enjoy/5318776
+- The rise of the alt AI accelerators
+  https://www.theregister.com/hpc/2027/01/01/the-rise-of-the-alt-ai-accelerators/5313280
+- Linux Mint and Deepin both turn 27 amid distro release flurry
+  https://www.theregister.com/os-platforms/2027/01/01/linux-mint-and-deepin-both-turn-27-amid-distro-release-flurry/5318731
+
+🛠️ SYSADMIN
+- In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor
+  https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/
+- Third VMware vCenter Flaw Flagged as Exploited in Two Months
+  https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/
+- Zoho Customer Data Exfiltrated in Social Engineering Attack
+  https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack/
+- US Government Names Crypto Algorithms at Risk From AI Discoveries
+  https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries/
+
+📚 WORD OF THE DAY
+Threat actor: a person or group that carries out cyberattacks.
+Example: "The threat actor used phishing emails."
+In Portuguese: agente de ameaça
